@@ -1,0 +1,790 @@
+{
+  "fragancias": [
+    {
+      "id_fragancia": 51,
+      "nombre_fragancia": "1 Million Parfum",
+      "marca_fragancia": "Paco Rabanne",
+      "clasificacion": "hombre",
+      "tipo_uso": "frio",
+      "en_oferta": false,
+      "descuento_pct": 0
+    },
+    {
+      "id_fragancia": 24,
+      "nombre_fragancia": "212 NYC",
+      "marca_fragancia": "Carolina Herrera",
+      "clasificacion": "hombre",
+      "tipo_uso": "calor",
+      "en_oferta": false,
+      "descuento_pct": 0
+    },
+    {
+      "id_fragancia": 14,
+      "nombre_fragancia": "212 VIP Black",
+      "marca_fragancia": "Carolina Herrera",
+      "clasificacion": "hombre",
+      "tipo_uso": "frio",
+      "en_oferta": false,
+      "descuento_pct": 0
+    },
+    {
+      "id_fragancia": 70,
+      "nombre_fragancia": "360 purple",
+      "marca_fragancia": "Perry Ellis",
+      "clasificacion": "mujer",
+      "tipo_uso": "calor",
+      "en_oferta": false,
+      "descuento_pct": 0
+    },
+    {
+      "id_fragancia": 90,
+      "nombre_fragancia": "360 women EDT",
+      "marca_fragancia": "Perry Ellis",
+      "clasificacion": "mujer",
+      "tipo_uso": "calor",
+      "en_oferta": false,
+      "descuento_pct": 0
+    },
+    {
+      "id_fragancia": 53,
+      "nombre_fragancia": "Absolu Aventus 2023",
+      "marca_fragancia": "Creed",
+      "clasificacion": "hombre",
+      "tipo_uso": "ambos",
+      "en_oferta": false,
+      "descuento_pct": 0
+    },
+    {
+      "id_fragancia": 46,
+      "nombre_fragancia": "Acqua di Gio",
+      "marca_fragancia": "Giorgio Armani",
+      "clasificacion": "hombre",
+      "tipo_uso": "calor",
+      "en_oferta": false,
+      "descuento_pct": 0
+    },
+    {
+      "id_fragancia": 13,
+      "nombre_fragancia": "Acqua Di Gio Elixir",
+      "marca_fragancia": "Giorgio Armani",
+      "clasificacion": "hombre",
+      "tipo_uso": "frio",
+      "en_oferta": false,
+      "descuento_pct": 0
+    },
+    {
+      "id_fragancia": 11,
+      "nombre_fragancia": "Acqua di Gio Profundo Parfum",
+      "marca_fragancia": "Giorgio Armani",
+      "clasificacion": "hombre",
+      "tipo_uso": "calor",
+      "en_oferta": false,
+      "descuento_pct": 0
+    },
+    {
+      "id_fragancia": 91,
+      "nombre_fragancia": "Acqua di gioia",
+      "marca_fragancia": "Giorgio Armani",
+      "clasificacion": "mujer",
+      "tipo_uso": "calor",
+      "en_oferta": false,
+      "descuento_pct": 0
+    },
+    {
+      "id_fragancia": 47,
+      "nombre_fragancia": "Arabians Tonka",
+      "marca_fragancia": "Montale",
+      "clasificacion": "hombre",
+      "tipo_uso": "frio",
+      "en_oferta": false,
+      "descuento_pct": 0
+    },
+    {
+      "id_fragancia": 35,
+      "nombre_fragancia": "Aventus",
+      "marca_fragancia": "Creed",
+      "clasificacion": "hombre",
+      "tipo_uso": "ambos",
+      "en_oferta": false,
+      "descuento_pct": 0
+    },
+    {
+      "id_fragancia": 84,
+      "nombre_fragancia": "Baccarat Rouge 540",
+      "marca_fragancia": "Maison Francis",
+      "clasificacion": "unisex",
+      "tipo_uso": "frio",
+      "en_oferta": false,
+      "descuento_pct": 0
+    },
+    {
+      "id_fragancia": 58,
+      "nombre_fragancia": "Baccarat Rouge 540 EDP",
+      "marca_fragancia": "Maison Francis",
+      "clasificacion": "unisex",
+      "tipo_uso": "frio",
+      "en_oferta": false,
+      "descuento_pct": 0
+    },
+    {
+      "id_fragancia": 49,
+      "nombre_fragancia": "Black Afgano",
+      "marca_fragancia": "Nasomatto",
+      "clasificacion": "unisex",
+      "tipo_uso": "frio",
+      "en_oferta": false,
+      "descuento_pct": 0
+    },
+    {
+      "id_fragancia": 45,
+      "nombre_fragancia": "Black XS L'Exces for him",
+      "marca_fragancia": "Paco Rabanne",
+      "clasificacion": "hombre",
+      "tipo_uso": "ambos",
+      "en_oferta": false,
+      "descuento_pct": 0
+    },
+    {
+      "id_fragancia": 59,
+      "nombre_fragancia": "Bleecker Street",
+      "marca_fragancia": "Bond No.9",
+      "clasificacion": "unisex",
+      "tipo_uso": "calor",
+      "en_oferta": false,
+      "descuento_pct": 0
+    },
+    {
+      "id_fragancia": 23,
+      "nombre_fragancia": "Bleu de Chanel EDT",
+      "marca_fragancia": "Chanel",
+      "clasificacion": "hombre",
+      "tipo_uso": "ambos",
+      "en_oferta": false,
+      "descuento_pct": 0
+    },
+    {
+      "id_fragancia": 27,
+      "nombre_fragancia": "Bleu de Chanel Parfum",
+      "marca_fragancia": "Chanel",
+      "clasificacion": "hombre",
+      "tipo_uso": "calor",
+      "en_oferta": false,
+      "descuento_pct": 0
+    },
+    {
+      "id_fragancia": 86,
+      "nombre_fragancia": "Bloom",
+      "marca_fragancia": "Gucci",
+      "clasificacion": "mujer",
+      "tipo_uso": "calor",
+      "en_oferta": false,
+      "descuento_pct": 0
+    },
+    {
+      "id_fragancia": 52,
+      "nombre_fragancia": "Blue Talisman",
+      "marca_fragancia": "Ex Nihilo",
+      "clasificacion": "unisex",
+      "tipo_uso": "calor",
+      "en_oferta": false,
+      "descuento_pct": 0
+    },
+    {
+      "id_fragancia": 41,
+      "nombre_fragancia": "Bottled Absolu",
+      "marca_fragancia": "Hugo Boss",
+      "clasificacion": "hombre",
+      "tipo_uso": "frio",
+      "en_oferta": false,
+      "descuento_pct": 0
+    },
+    {
+      "id_fragancia": 67,
+      "nombre_fragancia": "Can can",
+      "marca_fragancia": "Paris Hilton",
+      "clasificacion": "mujer",
+      "tipo_uso": "ambos",
+      "en_oferta": false,
+      "descuento_pct": 0
+    },
+    {
+      "id_fragancia": 73,
+      "nombre_fragancia": "Chance fraiche",
+      "marca_fragancia": "Chanel",
+      "clasificacion": "mujer",
+      "tipo_uso": "calor",
+      "en_oferta": false,
+      "descuento_pct": 0
+    },
+    {
+      "id_fragancia": 79,
+      "nombre_fragancia": "Cloud Pink edp",
+      "marca_fragancia": "Ariana Grande",
+      "clasificacion": "mujer",
+      "tipo_uso": "calor",
+      "en_oferta": false,
+      "descuento_pct": 0
+    },
+    {
+      "id_fragancia": 77,
+      "nombre_fragancia": "Coco Chanel edp",
+      "marca_fragancia": "Chanel",
+      "clasificacion": "mujer",
+      "tipo_uso": "frio",
+      "en_oferta": false,
+      "descuento_pct": 0
+    },
+    {
+      "id_fragancia": 85,
+      "nombre_fragancia": "Coco mademoiselle",
+      "marca_fragancia": "Chanel",
+      "clasificacion": "mujer",
+      "tipo_uso": "ambos",
+      "en_oferta": false,
+      "descuento_pct": 0
+    },
+    {
+      "id_fragancia": 15,
+      "nombre_fragancia": "Costa Azzura parfum",
+      "marca_fragancia": "Tom Ford",
+      "clasificacion": "hombre",
+      "tipo_uso": "calor",
+      "en_oferta": false,
+      "descuento_pct": 0
+    },
+    {
+      "id_fragancia": 62,
+      "nombre_fragancia": "Donna Born in Roma",
+      "marca_fragancia": "Valentino",
+      "clasificacion": "mujer",
+      "tipo_uso": "ambos",
+      "en_oferta": false,
+      "descuento_pct": 0
+    },
+    {
+      "id_fragancia": 38,
+      "nombre_fragancia": "Dylan blue",
+      "marca_fragancia": "Versace",
+      "clasificacion": "hombre",
+      "tipo_uso": "calor",
+      "en_oferta": false,
+      "descuento_pct": 0
+    },
+    {
+      "id_fragancia": 36,
+      "nombre_fragancia": "Eros Flame",
+      "marca_fragancia": "Versace",
+      "clasificacion": "hombre",
+      "tipo_uso": "ambos",
+      "en_oferta": false,
+      "descuento_pct": 0
+    },
+    {
+      "id_fragancia": 81,
+      "nombre_fragancia": "Eros pour Femme",
+      "marca_fragancia": "Versace",
+      "clasificacion": "mujer",
+      "tipo_uso": "calor",
+      "en_oferta": false,
+      "descuento_pct": 0
+    },
+    {
+      "id_fragancia": 12,
+      "nombre_fragancia": "Eros Versace",
+      "marca_fragancia": "Versace",
+      "clasificacion": "hombre",
+      "tipo_uso": "ambos",
+      "en_oferta": false,
+      "descuento_pct": 0
+    },
+    {
+      "id_fragancia": 25,
+      "nombre_fragancia": "Eternity for men",
+      "marca_fragancia": "Calvin Klein",
+      "clasificacion": "hombre",
+      "tipo_uso": "calor",
+      "en_oferta": false,
+      "descuento_pct": 0
+    },
+    {
+      "id_fragancia": 56,
+      "nombre_fragancia": "Go mango edp",
+      "marca_fragancia": "Armaf",
+      "clasificacion": "unisex",
+      "tipo_uso": "calor",
+      "en_oferta": false,
+      "descuento_pct": 0
+    },
+    {
+      "id_fragancia": 30,
+      "nombre_fragancia": "Green Irish Tweed",
+      "marca_fragancia": "Creed",
+      "clasificacion": "hombre",
+      "tipo_uso": "calor",
+      "en_oferta": false,
+      "descuento_pct": 0
+    },
+    {
+      "id_fragancia": 75,
+      "nombre_fragancia": "Halloween EDT",
+      "marca_fragancia": "Jesus del Pozo",
+      "clasificacion": "mujer",
+      "tipo_uso": "calor",
+      "en_oferta": false,
+      "descuento_pct": 0
+    },
+    {
+      "id_fragancia": 76,
+      "nombre_fragancia": "Her EDP",
+      "marca_fragancia": "Burberry",
+      "clasificacion": "mujer",
+      "tipo_uso": "calor",
+      "en_oferta": false,
+      "descuento_pct": 0
+    },
+    {
+      "id_fragancia": 64,
+      "nombre_fragancia": "Her elixir EDP",
+      "marca_fragancia": "Burberry",
+      "clasificacion": "mujer",
+      "tipo_uso": "ambos",
+      "en_oferta": false,
+      "descuento_pct": 0
+    },
+    {
+      "id_fragancia": 42,
+      "nombre_fragancia": "Homme intense",
+      "marca_fragancia": "Dior",
+      "clasificacion": "hombre",
+      "tipo_uso": "frio",
+      "en_oferta": false,
+      "descuento_pct": 0
+    },
+    {
+      "id_fragancia": 29,
+      "nombre_fragancia": "Imagination",
+      "marca_fragancia": "Louis Vuitton",
+      "clasificacion": "hombre",
+      "tipo_uso": "calor",
+      "en_oferta": false,
+      "descuento_pct": 0
+    },
+    {
+      "id_fragancia": 43,
+      "nombre_fragancia": "Invictus Victory Elixir Rabanne",
+      "marca_fragancia": "Paco Rabanne",
+      "clasificacion": "hombre",
+      "tipo_uso": "frio",
+      "en_oferta": false,
+      "descuento_pct": 0
+    },
+    {
+      "id_fragancia": 54,
+      "nombre_fragancia": "Ivory",
+      "marca_fragancia": "Valentino",
+      "clasificacion": "hombre",
+      "tipo_uso": "frio",
+      "en_oferta": false,
+      "descuento_pct": 0
+    },
+    {
+      "id_fragancia": 60,
+      "nombre_fragancia": "Khamrah EDP",
+      "marca_fragancia": "Lattafa",
+      "clasificacion": "unisex",
+      "tipo_uso": "frio",
+      "en_oferta": false,
+      "descuento_pct": 0
+    },
+    {
+      "id_fragancia": 17,
+      "nombre_fragancia": "King eau de parfum",
+      "marca_fragancia": "Bharara",
+      "clasificacion": "hombre",
+      "tipo_uso": "frio",
+      "en_oferta": false,
+      "descuento_pct": 0
+    },
+    {
+      "id_fragancia": 63,
+      "nombre_fragancia": "La belle paradise garden",
+      "marca_fragancia": "Jean Paul Gaultier",
+      "clasificacion": "mujer",
+      "tipo_uso": "calor",
+      "en_oferta": false,
+      "descuento_pct": 0
+    },
+    {
+      "id_fragancia": 69,
+      "nombre_fragancia": "La bomba",
+      "marca_fragancia": "Carolina Herrera",
+      "clasificacion": "mujer",
+      "tipo_uso": "calor",
+      "en_oferta": false,
+      "descuento_pct": 0
+    },
+    {
+      "id_fragancia": 82,
+      "nombre_fragancia": "La vie est belle",
+      "marca_fragancia": "Lancôme",
+      "clasificacion": "mujer",
+      "tipo_uso": "frio",
+      "en_oferta": false,
+      "descuento_pct": 0
+    },
+    {
+      "id_fragancia": 32,
+      "nombre_fragancia": "Layton EDP",
+      "marca_fragancia": "Perfums de Marly",
+      "clasificacion": "hombre",
+      "tipo_uso": "ambos",
+      "en_oferta": false,
+      "descuento_pct": 0
+    },
+    {
+      "id_fragancia": 55,
+      "nombre_fragancia": "Le Beau Le parfum",
+      "marca_fragancia": "Jean Paul Gaultier",
+      "clasificacion": "hombre",
+      "tipo_uso": "frio",
+      "en_oferta": false,
+      "descuento_pct": 0
+    },
+    {
+      "id_fragancia": 34,
+      "nombre_fragancia": "Le male elixir",
+      "marca_fragancia": "Jean Paul Gaultier",
+      "clasificacion": "hombre",
+      "tipo_uso": "frio",
+      "en_oferta": false,
+      "descuento_pct": 0
+    },
+    {
+      "id_fragancia": 21,
+      "nombre_fragancia": "Le male le parfum",
+      "marca_fragancia": "Jean Paul Gaultier",
+      "clasificacion": "hombre",
+      "tipo_uso": "frio",
+      "en_oferta": false,
+      "descuento_pct": 0
+    },
+    {
+      "id_fragancia": 71,
+      "nombre_fragancia": "Libre EDT",
+      "marca_fragancia": "Yves Saint Laurent",
+      "clasificacion": "mujer",
+      "tipo_uso": "ambos",
+      "en_oferta": false,
+      "descuento_pct": 0
+    },
+    {
+      "id_fragancia": 44,
+      "nombre_fragancia": "Light Blue Eau Intense Pour Homme",
+      "marca_fragancia": "Dolce & Gabbana",
+      "clasificacion": "hombre",
+      "tipo_uso": "calor",
+      "en_oferta": false,
+      "descuento_pct": 0
+    },
+    {
+      "id_fragancia": 78,
+      "nombre_fragancia": "Light blue pour femme",
+      "marca_fragancia": "Dolce & Gabbana",
+      "clasificacion": "mujer",
+      "tipo_uso": "calor",
+      "en_oferta": false,
+      "descuento_pct": 0
+    },
+    {
+      "id_fragancia": 40,
+      "nombre_fragancia": "Luna rossa black edp",
+      "marca_fragancia": "Prada",
+      "clasificacion": "hombre",
+      "tipo_uso": "frio",
+      "en_oferta": false,
+      "descuento_pct": 0
+    },
+    {
+      "id_fragancia": 10,
+      "nombre_fragancia": "Luna Rossa Ocean EDT",
+      "marca_fragancia": "Prada",
+      "clasificacion": "hombre",
+      "tipo_uso": "calor",
+      "en_oferta": false,
+      "descuento_pct": 0
+    },
+    {
+      "id_fragancia": 66,
+      "nombre_fragancia": "Miss Dior",
+      "marca_fragancia": "Dior",
+      "clasificacion": "mujer",
+      "tipo_uso": "ambos",
+      "en_oferta": false,
+      "descuento_pct": 0
+    },
+    {
+      "id_fragancia": 72,
+      "nombre_fragancia": "My way",
+      "marca_fragancia": "Giorgio Armani",
+      "clasificacion": "mujer",
+      "tipo_uso": "calor",
+      "en_oferta": false,
+      "descuento_pct": 0
+    },
+    {
+      "id_fragancia": 83,
+      "nombre_fragancia": "My way intense",
+      "marca_fragancia": "Giorgio Armani",
+      "clasificacion": "mujer",
+      "tipo_uso": "ambos",
+      "en_oferta": false,
+      "descuento_pct": 0
+    },
+    {
+      "id_fragancia": 8,
+      "nombre_fragancia": "Myself eau de parfum",
+      "marca_fragancia": "Yves Saint Laurent",
+      "clasificacion": "hombre",
+      "tipo_uso": "ambos",
+      "en_oferta": false,
+      "descuento_pct": 0
+    },
+    {
+      "id_fragancia": 9,
+      "nombre_fragancia": "Najim Parfum",
+      "marca_fragancia": "Versace",
+      "clasificacion": "hombre",
+      "tipo_uso": "frio",
+      "en_oferta": true,
+      "descuento_pct": 15
+    },
+    {
+      "id_fragancia": 18,
+      "nombre_fragancia": "Ombré leather",
+      "marca_fragancia": "Tom Ford",
+      "clasificacion": "hombre",
+      "tipo_uso": "frio",
+      "en_oferta": false,
+      "descuento_pct": 0
+    },
+    {
+      "id_fragancia": 16,
+      "nombre_fragancia": "Paradise Garden",
+      "marca_fragancia": "Jean Paul Gaultier",
+      "clasificacion": "hombre",
+      "tipo_uso": "calor",
+      "en_oferta": false,
+      "descuento_pct": 0
+    },
+    {
+      "id_fragancia": 68,
+      "nombre_fragancia": "Paris Venise",
+      "marca_fragancia": "Chanel",
+      "clasificacion": "mujer",
+      "tipo_uso": "calor",
+      "en_oferta": false,
+      "descuento_pct": 0
+    },
+    {
+      "id_fragancia": 65,
+      "nombre_fragancia": "Poison EDT",
+      "marca_fragancia": "Dior",
+      "clasificacion": "mujer",
+      "tipo_uso": "frio",
+      "en_oferta": false,
+      "descuento_pct": 0
+    },
+    {
+      "id_fragancia": 22,
+      "nombre_fragancia": "Polo blue EDT",
+      "marca_fragancia": "POLO",
+      "clasificacion": "hombre",
+      "tipo_uso": "calor",
+      "en_oferta": false,
+      "descuento_pct": 0
+    },
+    {
+      "id_fragancia": 88,
+      "nombre_fragancia": "Power of You",
+      "marca_fragancia": "Giorgio Armani",
+      "clasificacion": "mujer",
+      "tipo_uso": "calor",
+      "en_oferta": false,
+      "descuento_pct": 0
+    },
+    {
+      "id_fragancia": 74,
+      "nombre_fragancia": "Prada paradoxe",
+      "marca_fragancia": "Prada",
+      "clasificacion": "mujer",
+      "tipo_uso": "ambos",
+      "en_oferta": false,
+      "descuento_pct": 0
+    },
+    {
+      "id_fragancia": 26,
+      "nombre_fragancia": "Pure Xs Night",
+      "marca_fragancia": "Paco Rabanne",
+      "clasificacion": "hombre",
+      "tipo_uso": "frio",
+      "en_oferta": false,
+      "descuento_pct": 0
+    },
+    {
+      "id_fragancia": 50,
+      "nombre_fragancia": "Rockstud Noir",
+      "marca_fragancia": "Valentino",
+      "clasificacion": "hombre",
+      "tipo_uso": "calor",
+      "en_oferta": false,
+      "descuento_pct": 0
+    },
+    {
+      "id_fragancia": 57,
+      "nombre_fragancia": "Santal 33 EDP",
+      "marca_fragancia": "Le labo",
+      "clasificacion": "unisex",
+      "tipo_uso": "ambos",
+      "en_oferta": false,
+      "descuento_pct": 0
+    },
+    {
+      "id_fragancia": 37,
+      "nombre_fragancia": "Sauvage EDT",
+      "marca_fragancia": "Dior",
+      "clasificacion": "hombre",
+      "tipo_uso": "ambos",
+      "en_oferta": false,
+      "descuento_pct": 0
+    },
+    {
+      "id_fragancia": 7,
+      "nombre_fragancia": "Sauvage Elixir",
+      "marca_fragancia": "Dior",
+      "clasificacion": "hombre",
+      "tipo_uso": "frio",
+      "en_oferta": true,
+      "descuento_pct": 15
+    },
+    {
+      "id_fragancia": 80,
+      "nombre_fragancia": "Scandal",
+      "marca_fragancia": "Jean Paul Gaultier",
+      "clasificacion": "mujer",
+      "tipo_uso": "frio",
+      "en_oferta": false,
+      "descuento_pct": 0
+    },
+    {
+      "id_fragancia": 20,
+      "nombre_fragancia": "Scandal eau de toilette",
+      "marca_fragancia": "Jean Paul Gaultier",
+      "clasificacion": "hombre",
+      "tipo_uso": "frio",
+      "en_oferta": false,
+      "descuento_pct": 0
+    },
+    {
+      "id_fragancia": 33,
+      "nombre_fragancia": "Stronger with you intensely",
+      "marca_fragancia": "Emporio Armani",
+      "clasificacion": "hombre",
+      "tipo_uso": "frio",
+      "en_oferta": false,
+      "descuento_pct": 0
+    },
+    {
+      "id_fragancia": 87,
+      "nombre_fragancia": "Thank U Next",
+      "marca_fragancia": "Ariana Grande",
+      "clasificacion": "mujer",
+      "tipo_uso": "calor",
+      "en_oferta": false,
+      "descuento_pct": 0
+    },
+    {
+      "id_fragancia": 6,
+      "nombre_fragancia": "The Most Wanted eau de Parfum intense",
+      "marca_fragancia": "Azzaro",
+      "clasificacion": "hombre",
+      "tipo_uso": "frio",
+      "en_oferta": false,
+      "descuento_pct": 0
+    },
+    {
+      "id_fragancia": 19,
+      "nombre_fragancia": "The most wanted Parfum",
+      "marca_fragancia": "Azzaro",
+      "clasificacion": "hombre",
+      "tipo_uso": "frio",
+      "en_oferta": false,
+      "descuento_pct": 0
+    },
+    {
+      "id_fragancia": 61,
+      "nombre_fragancia": "Toy 2 Pearl",
+      "marca_fragancia": "Moschino",
+      "clasificacion": "mujer",
+      "tipo_uso": "calor",
+      "en_oferta": false,
+      "descuento_pct": 0
+    },
+    {
+      "id_fragancia": 48,
+      "nombre_fragancia": "Ultra Male EDT",
+      "marca_fragancia": "Jean Paul Gaultier",
+      "clasificacion": "hombre",
+      "tipo_uso": "frio",
+      "en_oferta": false,
+      "descuento_pct": 0
+    },
+    {
+      "id_fragancia": 28,
+      "nombre_fragancia": "Uomo born in Roma coral fantasy",
+      "marca_fragancia": "Valentino",
+      "clasificacion": "hombre",
+      "tipo_uso": "ambos",
+      "en_oferta": false,
+      "descuento_pct": 0
+    },
+    {
+      "id_fragancia": 39,
+      "nombre_fragancia": "Uomo born in Roma intense",
+      "marca_fragancia": "Valentino",
+      "clasificacion": "hombre",
+      "tipo_uso": "frio",
+      "en_oferta": false,
+      "descuento_pct": 0
+    },
+    {
+      "id_fragancia": 89,
+      "nombre_fragancia": "Very Good Girl Elixir",
+      "marca_fragancia": "Carolina Herrera",
+      "clasificacion": "mujer",
+      "tipo_uso": "frio",
+      "en_oferta": false,
+      "descuento_pct": 0
+    },
+    {
+      "id_fragancia": 31,
+      "nombre_fragancia": "Y Iced cologne EDT",
+      "marca_fragancia": "Yves Saint Laurent",
+      "clasificacion": "hombre",
+      "tipo_uso": "calor",
+      "en_oferta": false,
+      "descuento_pct": 0
+    }
+  ],
+  "envases": [
+    {
+      "id_envases": 1,
+      "dimension_envases": "10",
+      "precio": "50.00"
+    },
+    {
+      "id_envases": 2,
+      "dimension_envases": "50",
+      "precio": "200.00"
+    }
+  ]
+}

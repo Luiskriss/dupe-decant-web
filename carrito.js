@@ -5,8 +5,6 @@
 
 // --- CONFIGURACIÓN (lo único que normalmente vas a cambiar) ---
 
-// Dirección del servidor. Cuando publiques la página, aquí cambia.
-const API = "http://localhost:3000";
 
 // Tu número de WhatsApp con código de país, sin espacios ni signos.
 // Ejemplo en Guatemala: "50212345678"
@@ -16,17 +14,11 @@ const NUMERO_WHATSAPP = "50233036333";
 // Todas las páginas piden los datos con esta función. Si más adelante los
 // datos salen de un archivo en vez del servidor, solo se cambia aquí.
 async function cargarDatos() {
-  const [resFrag, resEnv] = await Promise.all([
-    fetch(API + "/api/fragancias"),
-    fetch(API + "/api/envases"),
-  ]);
-  if (!resFrag.ok || !resEnv.ok) {
-    throw new Error("El servidor respondió con error");
+  const respuesta = await fetch("catalogo.json");
+  if (!respuesta.ok) {
+    throw new Error("No se pudo leer catalogo.json");
   }
-  return {
-    fragancias: await resFrag.json(),
-    envases: await resEnv.json(),
-  };
+  return await respuesta.json();
 }
 
 // --- UTILIDADES ---
