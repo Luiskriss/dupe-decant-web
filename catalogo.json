@@ -6,8 +6,8 @@
       "marca_fragancia": "Paco Rabanne",
       "clasificacion": "hombre",
       "tipo_uso": "frio",
-      "en_oferta": false,
-      "descuento_pct": 0
+      "en_oferta": true,
+      "descuento_pct": 16
     },
     {
       "id_fragancia": 24,
@@ -42,8 +42,8 @@
       "marca_fragancia": "Perry Ellis",
       "clasificacion": "mujer",
       "tipo_uso": "calor",
-      "en_oferta": false,
-      "descuento_pct": 0
+      "en_oferta": true,
+      "descuento_pct": 16
     },
     {
       "id_fragancia": 53,
@@ -51,8 +51,8 @@
       "marca_fragancia": "Creed",
       "clasificacion": "hombre",
       "tipo_uso": "ambos",
-      "en_oferta": false,
-      "descuento_pct": 0
+      "en_oferta": true,
+      "descuento_pct": 16
     },
     {
       "id_fragancia": 46,
@@ -60,8 +60,8 @@
       "marca_fragancia": "Giorgio Armani",
       "clasificacion": "hombre",
       "tipo_uso": "calor",
-      "en_oferta": false,
-      "descuento_pct": 0
+      "en_oferta": true,
+      "descuento_pct": 16
     },
     {
       "id_fragancia": 13,
@@ -87,8 +87,8 @@
       "marca_fragancia": "Giorgio Armani",
       "clasificacion": "mujer",
       "tipo_uso": "calor",
-      "en_oferta": false,
-      "descuento_pct": 0
+      "en_oferta": true,
+      "descuento_pct": 16
     },
     {
       "id_fragancia": 47,
@@ -96,8 +96,8 @@
       "marca_fragancia": "Montale",
       "clasificacion": "hombre",
       "tipo_uso": "frio",
-      "en_oferta": false,
-      "descuento_pct": 0
+      "en_oferta": true,
+      "descuento_pct": 16
     },
     {
       "id_fragancia": 35,
@@ -105,8 +105,8 @@
       "marca_fragancia": "Creed",
       "clasificacion": "hombre",
       "tipo_uso": "ambos",
-      "en_oferta": false,
-      "descuento_pct": 0
+      "en_oferta": true,
+      "descuento_pct": 16
     },
     {
       "id_fragancia": 84,
@@ -114,8 +114,8 @@
       "marca_fragancia": "Maison Francis",
       "clasificacion": "unisex",
       "tipo_uso": "frio",
-      "en_oferta": false,
-      "descuento_pct": 0
+      "en_oferta": true,
+      "descuento_pct": 16
     },
     {
       "id_fragancia": 58,
@@ -123,8 +123,8 @@
       "marca_fragancia": "Maison Francis",
       "clasificacion": "unisex",
       "tipo_uso": "frio",
-      "en_oferta": false,
-      "descuento_pct": 0
+      "en_oferta": true,
+      "descuento_pct": 16
     },
     {
       "id_fragancia": 49,
@@ -132,8 +132,8 @@
       "marca_fragancia": "Nasomatto",
       "clasificacion": "unisex",
       "tipo_uso": "frio",
-      "en_oferta": false,
-      "descuento_pct": 0
+      "en_oferta": true,
+      "descuento_pct": 16
     },
     {
       "id_fragancia": 45,
@@ -186,8 +186,8 @@
       "marca_fragancia": "Ex Nihilo",
       "clasificacion": "unisex",
       "tipo_uso": "calor",
-      "en_oferta": false,
-      "descuento_pct": 0
+      "en_oferta": true,
+      "descuento_pct": 16
     },
     {
       "id_fragancia": 41,
@@ -204,8 +204,8 @@
       "marca_fragancia": "Paris Hilton",
       "clasificacion": "mujer",
       "tipo_uso": "ambos",
-      "en_oferta": false,
-      "descuento_pct": 0
+      "en_oferta": true,
+      "descuento_pct": 16
     },
     {
       "id_fragancia": 73,
@@ -231,8 +231,8 @@
       "marca_fragancia": "Chanel",
       "clasificacion": "mujer",
       "tipo_uso": "frio",
-      "en_oferta": false,
-      "descuento_pct": 0
+      "en_oferta": true,
+      "descuento_pct": 16
     },
     {
       "id_fragancia": 85,
@@ -240,8 +240,8 @@
       "marca_fragancia": "Chanel",
       "clasificacion": "mujer",
       "tipo_uso": "ambos",
-      "en_oferta": false,
-      "descuento_pct": 0
+      "en_oferta": true,
+      "descuento_pct": 16
     },
     {
       "id_fragancia": 15,
@@ -249,8 +249,8 @@
       "marca_fragancia": "Tom Ford",
       "clasificacion": "hombre",
       "tipo_uso": "calor",
-      "en_oferta": false,
-      "descuento_pct": 0
+      "en_oferta": true,
+      "descuento_pct": 16
     },
     {
       "id_fragancia": 62,
@@ -294,8 +294,8 @@
       "marca_fragancia": "Versace",
       "clasificacion": "hombre",
       "tipo_uso": "ambos",
-      "en_oferta": false,
-      "descuento_pct": 0
+      "en_oferta": true,
+      "descuento_pct": 16
     },
     {
       "id_fragancia": 25,
@@ -303,8 +303,8 @@
       "marca_fragancia": "Calvin Klein",
       "clasificacion": "hombre",
       "tipo_uso": "calor",
-      "en_oferta": false,
-      "descuento_pct": 0
+      "en_oferta": true,
+      "descuento_pct": 16
     },
     {
       "id_fragancia": 56,
@@ -312,8 +312,8 @@
       "marca_fragancia": "Armaf",
       "clasificacion": "unisex",
       "tipo_uso": "calor",
-      "en_oferta": false,
-      "descuento_pct": 0
+      "en_oferta": true,
+      "descuento_pct": 16
     },
     {
       "id_fragancia": 30,
@@ -330,8 +330,8 @@
       "marca_fragancia": "Jesus del Pozo",
       "clasificacion": "mujer",
       "tipo_uso": "calor",
-      "en_oferta": false,
-      "descuento_pct": 0
+      "en_oferta": true,
+      "descuento_pct": 16
     },
     {
       "id_fragancia": 76,
@@ -357,8 +357,8 @@
       "marca_fragancia": "Dior",
       "clasificacion": "hombre",
       "tipo_uso": "frio",
-      "en_oferta": false,
-      "descuento_pct": 0
+      "en_oferta": true,
+      "descuento_pct": 16
     },
     {
       "id_fragancia": 29,
@@ -384,8 +384,8 @@
       "marca_fragancia": "Valentino",
       "clasificacion": "hombre",
       "tipo_uso": "frio",
-      "en_oferta": false,
-      "descuento_pct": 0
+      "en_oferta": true,
+      "descuento_pct": 16
     },
     {
       "id_fragancia": 60,
@@ -411,8 +411,8 @@
       "marca_fragancia": "Jean Paul Gaultier",
       "clasificacion": "mujer",
       "tipo_uso": "calor",
-      "en_oferta": false,
-      "descuento_pct": 0
+      "en_oferta": true,
+      "descuento_pct": 16
     },
     {
       "id_fragancia": 69,
@@ -438,8 +438,8 @@
       "marca_fragancia": "Perfums de Marly",
       "clasificacion": "hombre",
       "tipo_uso": "ambos",
-      "en_oferta": false,
-      "descuento_pct": 0
+      "en_oferta": true,
+      "descuento_pct": 16
     },
     {
       "id_fragancia": 55,
@@ -447,8 +447,8 @@
       "marca_fragancia": "Jean Paul Gaultier",
       "clasificacion": "hombre",
       "tipo_uso": "frio",
-      "en_oferta": false,
-      "descuento_pct": 0
+      "en_oferta": true,
+      "descuento_pct": 16
     },
     {
       "id_fragancia": 34,
@@ -483,8 +483,8 @@
       "marca_fragancia": "Dolce & Gabbana",
       "clasificacion": "hombre",
       "tipo_uso": "calor",
-      "en_oferta": false,
-      "descuento_pct": 0
+      "en_oferta": true,
+      "descuento_pct": 16
     },
     {
       "id_fragancia": 78,
@@ -492,8 +492,8 @@
       "marca_fragancia": "Dolce & Gabbana",
       "clasificacion": "mujer",
       "tipo_uso": "calor",
-      "en_oferta": false,
-      "descuento_pct": 0
+      "en_oferta": true,
+      "descuento_pct": 16
     },
     {
       "id_fragancia": 40,
@@ -501,8 +501,8 @@
       "marca_fragancia": "Prada",
       "clasificacion": "hombre",
       "tipo_uso": "frio",
-      "en_oferta": false,
-      "descuento_pct": 0
+      "en_oferta": true,
+      "descuento_pct": 16
     },
     {
       "id_fragancia": 10,
@@ -510,8 +510,8 @@
       "marca_fragancia": "Prada",
       "clasificacion": "hombre",
       "tipo_uso": "calor",
-      "en_oferta": false,
-      "descuento_pct": 0
+      "en_oferta": true,
+      "descuento_pct": 16
     },
     {
       "id_fragancia": 66,
@@ -528,8 +528,8 @@
       "marca_fragancia": "Giorgio Armani",
       "clasificacion": "mujer",
       "tipo_uso": "calor",
-      "en_oferta": false,
-      "descuento_pct": 0
+      "en_oferta": true,
+      "descuento_pct": 16
     },
     {
       "id_fragancia": 83,
@@ -537,8 +537,8 @@
       "marca_fragancia": "Giorgio Armani",
       "clasificacion": "mujer",
       "tipo_uso": "ambos",
-      "en_oferta": false,
-      "descuento_pct": 0
+      "en_oferta": true,
+      "descuento_pct": 16
     },
     {
       "id_fragancia": 8,
@@ -556,7 +556,7 @@
       "clasificacion": "hombre",
       "tipo_uso": "frio",
       "en_oferta": true,
-      "descuento_pct": 15
+      "descuento_pct": 16
     },
     {
       "id_fragancia": 18,
@@ -591,8 +591,8 @@
       "marca_fragancia": "Dior",
       "clasificacion": "mujer",
       "tipo_uso": "frio",
-      "en_oferta": false,
-      "descuento_pct": 0
+      "en_oferta": true,
+      "descuento_pct": 16
     },
     {
       "id_fragancia": 22,
@@ -609,8 +609,8 @@
       "marca_fragancia": "Giorgio Armani",
       "clasificacion": "mujer",
       "tipo_uso": "calor",
-      "en_oferta": false,
-      "descuento_pct": 0
+      "en_oferta": true,
+      "descuento_pct": 16
     },
     {
       "id_fragancia": 74,
@@ -618,8 +618,8 @@
       "marca_fragancia": "Prada",
       "clasificacion": "mujer",
       "tipo_uso": "ambos",
-      "en_oferta": false,
-      "descuento_pct": 0
+      "en_oferta": true,
+      "descuento_pct": 16
     },
     {
       "id_fragancia": 26,
@@ -636,8 +636,8 @@
       "marca_fragancia": "Valentino",
       "clasificacion": "hombre",
       "tipo_uso": "calor",
-      "en_oferta": false,
-      "descuento_pct": 0
+      "en_oferta": true,
+      "descuento_pct": 16
     },
     {
       "id_fragancia": 57,
@@ -654,8 +654,8 @@
       "marca_fragancia": "Dior",
       "clasificacion": "hombre",
       "tipo_uso": "ambos",
-      "en_oferta": false,
-      "descuento_pct": 0
+      "en_oferta": true,
+      "descuento_pct": 16
     },
     {
       "id_fragancia": 7,
@@ -663,8 +663,8 @@
       "marca_fragancia": "Dior",
       "clasificacion": "hombre",
       "tipo_uso": "frio",
-      "en_oferta": true,
-      "descuento_pct": 15
+      "en_oferta": false,
+      "descuento_pct": 0
     },
     {
       "id_fragancia": 80,
@@ -708,8 +708,8 @@
       "marca_fragancia": "Azzaro",
       "clasificacion": "hombre",
       "tipo_uso": "frio",
-      "en_oferta": false,
-      "descuento_pct": 0
+      "en_oferta": true,
+      "descuento_pct": 16
     },
     {
       "id_fragancia": 19,
@@ -726,8 +726,8 @@
       "marca_fragancia": "Moschino",
       "clasificacion": "mujer",
       "tipo_uso": "calor",
-      "en_oferta": false,
-      "descuento_pct": 0
+      "en_oferta": true,
+      "descuento_pct": 16
     },
     {
       "id_fragancia": 48,
@@ -771,8 +771,8 @@
       "marca_fragancia": "Yves Saint Laurent",
       "clasificacion": "hombre",
       "tipo_uso": "calor",
-      "en_oferta": false,
-      "descuento_pct": 0
+      "en_oferta": true,
+      "descuento_pct": 16
     }
   ],
   "envases": [
