@@ -1,24 +1,29 @@
-// ============================================================
-// carrito.js - lo usan TODAS las páginas.
-// Aquí vive la configuración, el carrito y el contador del encabezado.
-// ============================================================
 
-// --- CONFIGURACIÓN (lo único que normalmente vas a cambiar) ---
-
-
-// Tu número de WhatsApp con código de país, sin espacios ni signos.
-// Ejemplo en Guatemala: "50212345678"
 const NUMERO_WHATSAPP = "50233036333";
-
+const SUPABASE_URL = "https://xhfwqtrygcwbcbuffbtc.supabase.co";
+const SUPABASE_KEY = "sb_publishable_w8JrmZJZxW0CucGYC6PV7Q_5zHc28ih";
 // --- DATOS DEL CATÁLOGO ---
-// Todas las páginas piden los datos con esta función. Si más adelante los
-// datos salen de un archivo en vez del servidor, solo se cambia aquí.
+
 async function cargarDatos() {
-  const respuesta = await fetch("catalogo.json");
-  if (!respuesta.ok) {
-    throw new Error("No se pudo leer catalogo.json");
+  const cabeceras = { apikey: SUPABASE_KEY };
+  const [resFrag, resEnv] = await Promise.all([
+    fetch(
+      SUPABASE_URL +
+        "/rest/v1/fragancias?select=id_fragancia,nombre_fragancia,marca_fragancia,clasificacion,tipo_uso,en_oferta,descuento_pct,foto_url&order=nombre_fragancia",
+      { headers: cabeceras }
+    ),
+    fetch(
+      SUPABASE_URL + "/rest/v1/envases?select=id_envases,dimension_envases,precio&order=id_envases",
+      { headers: cabeceras }
+    ),
+  ]);
+  if (!resFrag.ok || !resEnv.ok) {
+    throw new Error("No se pudo leer el catálogo");
   }
-  return await respuesta.json();
+  return {
+    fragancias: await resFrag.json(),
+    envases: await resEnv.json(),
+  };
 }
 
 // --- UTILIDADES ---

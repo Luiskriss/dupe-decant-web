@@ -1,3 +1,4 @@
 node_modules/
 .env
 fotos-originales/
+supabase_datos.sql
