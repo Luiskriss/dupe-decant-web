@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Administrar | Dupe Decant</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23cfb07a'/%3E%3Ctext x='16' y='24' font-size='22' text-anchor='middle' fill='%232b2926' font-family='Georgia'%3ED%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="admin.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.58.0/dist/umd/supabase.js"></script>
+  <script src="carrito.js" defer></script>
+  <script src="admin.js" defer></script>
+</head>
+<body>
+
+  <header class="encabezado">
+    <div class="encabezado-interior">
+      <a href="index.html" class="logo">Dupe <span>Decant</span></a>
+      <nav class="menu">
+        <a href="catalogo.html">Ver catálogo</a>
+        <button type="button" class="boton-texto" id="cerrar-sesion" hidden>Cerrar sesión</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="contenedor">
+
+    <div class="pagina-titulo">
+      <h1>Administrar</h1>
+      <p id="subtitulo">Entra con tu cuenta de administrador.</p>
+    </div>
+
+    <!-- Inicio de sesión -->
+    <section class="panel formulario admin-login" id="panel-login" hidden>
+      <h2>Iniciar sesión</h2>
+
+      <label for="correo">Correo</label>
+      <input type="email" id="correo" autocomplete="username">
+
+      <label for="clave">Contraseña</label>
+      <input type="password" id="clave" autocomplete="current-password">
+
+      <p class="error-form" id="error-login" role="alert" hidden></p>
+
+      <button type="button" class="boton boton-principal boton-ancho" id="entrar">Entrar</button>
+    </section>
+
+    <!-- Panel de administración -->
+    <section id="panel-admin" hidden>
+
+      <div class="pestanas admin-pestanas">
+        <button type="button" class="pestana activa" data-vista="ofertas">Ofertas</button>
+        <button type="button" class="pestana" data-vista="nueva">Agregar fragancia</button>
+        <button type="button" class="pestana" data-vista="editar">Editar</button>
+        <button type="button" class="pestana" data-vista="precios">Precios</button>
+      </div>
+
+      <!-- Vista: ofertas -->
+      <div id="vista-ofertas">
+
+      <div class="panel admin-barra">
+        <h2>Ofertas</h2>
+        <p class="admin-ayuda">Marca las fragancias, escribe el porcentaje y presiona «Poner en oferta». Los cambios se ven al instante en el catálogo.</p>
+
+        <div class="admin-fila">
+          <label for="admin-buscar" class="visualmente-oculto">Buscar</label>
+          <input type="search" id="admin-buscar" placeholder="Buscar por nombre o marca">
+          <label class="admin-solo">
+            <input type="checkbox" id="solo-ofertas"> Solo las que están en oferta
+          </label>
+        </div>
+
+        <div class="admin-fila admin-acciones">
+          <div class="admin-pct">
+            <label for="porcentaje">Descuento</label>
+            <input type="number" id="porcentaje" min="1" max="90" value="20" inputmode="numeric">
+            <span>%</span>
+          </div>
+          <button type="button" class="boton boton-principal" id="poner-oferta">Poner en oferta</button>
+          <button type="button" class="boton boton-secundario" id="quitar-oferta">Quitar oferta</button>
+        </div>
+
+        <div class="admin-fila admin-seleccion">
+          <button type="button" class="boton-texto" id="sel-visibles">Seleccionar las que se ven</button>
+          <button type="button" class="boton-texto" id="sel-ninguna">Limpiar selección</button>
+          <button type="button" class="boton-texto admin-peligro" id="quitar-todas">Quitar TODAS las ofertas</button>
+        </div>
+
+        <p class="admin-resumen" id="resumen"></p>
+        <p class="admin-mensaje" id="mensaje" role="status" hidden></p>
+      </div>
+
+      <div class="admin-lista" id="lista-admin"></div>
+
+      </div>
+
+      <!-- Vista: agregar una fragancia nueva -->
+      <div id="vista-nueva" hidden>
+        <section class="panel formulario admin-nueva">
+          <h2>Agregar fragancia</h2>
+
+          <label for="nueva-nombre">Nombre</label>
+          <input type="text" id="nueva-nombre" autocomplete="off">
+
+          <label for="nueva-marca">Marca</label>
+          <input type="text" id="nueva-marca" autocomplete="off">
+
+          <label for="nueva-clasificacion">¿Para quién es?</label>
+          <select id="nueva-clasificacion">
+            <option value="">Elige una opción</option>
+            <option value="mujer">Mujer</option>
+            <option value="hombre">Hombre</option>
+            <option value="unisex">Unisex</option>
+          </select>
+
+          <label for="nueva-uso">Clima ideal</label>
+          <select id="nueva-uso">
+            <option value="">Elige una opción</option>
+            <option value="frio">Clima frío</option>
+            <option value="calor">Clima cálido</option>
+            <option value="ambos">Frío y calor</option>
+          </select>
+
+          <label for="nueva-foto">Foto del frasco (opcional)</label>
+          <input type="file" id="nueva-foto" accept="image/*">
+          <p class="admin-ayuda">Se reduce sola antes de subirla. Funciona mejor con fondo blanco y el frasco al centro.</p>
+
+          <div class="vista-previa" id="vista-previa" hidden>
+            <img id="vista-previa-img" alt="Vista previa de la foto">
+          </div>
+
+          <p class="error-form" id="error-nueva" role="alert" hidden></p>
+          <p class="admin-mensaje" id="mensaje-nueva" role="status" hidden></p>
+
+          <button type="button" class="boton boton-principal boton-ancho" id="guardar-nueva">Guardar fragancia</button>
+        </section>
+      </div>
+
+      <!-- Vista: editar, cambiar foto o borrar -->
+      <div id="vista-editar" hidden>
+
+        <div id="editar-lista-caja">
+          <div class="panel">
+            <h2>Editar fragancias</h2>
+            <p class="admin-ayuda">Toca una fragancia para cambiar sus datos, su foto o para borrarla.</p>
+            <div class="admin-fila">
+              <label for="editar-buscar" class="visualmente-oculto">Buscar</label>
+              <input type="search" id="editar-buscar" class="admin-buscar-editar" placeholder="Buscar por nombre o marca">
+            </div>
+            <p class="admin-mensaje" id="editar-mensaje" role="status" hidden></p>
+          </div>
+          <div class="admin-lista admin-lista-editar" id="editar-lista"></div>
+        </div>
+
+        <section class="panel formulario admin-nueva" id="editar-form" hidden>
+          <h2>Editar fragancia</h2>
+
+          <label for="editar-nombre">Nombre</label>
+          <input type="text" id="editar-nombre" autocomplete="off">
+
+          <label for="editar-marca">Marca</label>
+          <input type="text" id="editar-marca" autocomplete="off">
+
+          <label for="editar-clasificacion">¿Para quién es?</label>
+          <select id="editar-clasificacion">
+            <option value="mujer">Mujer</option>
+            <option value="hombre">Hombre</option>
+            <option value="unisex">Unisex</option>
+          </select>
+
+          <label for="editar-uso">Clima ideal</label>
+          <select id="editar-uso">
+            <option value="frio">Clima frío</option>
+            <option value="calor">Clima cálido</option>
+            <option value="ambos">Frío y calor</option>
+          </select>
+
+          <label for="editar-foto">Foto del frasco</label>
+          <div class="vista-previa" id="editar-caja-foto">
+            <img id="editar-imagen" alt="Foto actual">
+            <span class="sin-foto-texto">Todavía no tiene foto</span>
+          </div>
+          <input type="file" id="editar-foto" accept="image/*">
+          <p class="admin-ayuda">Elige otra foto solo si quieres cambiarla. Se reduce sola antes de subirla.</p>
+
+          <p class="error-form" id="error-editar" role="alert" hidden></p>
+
+          <button type="button" class="boton boton-principal boton-ancho" id="guardar-edicion">Guardar cambios</button>
+          <button type="button" class="boton boton-secundario boton-ancho" id="cancelar-edicion">Volver a la lista</button>
+          <p class="admin-borrar"><button type="button" class="boton-texto admin-peligro" id="borrar-fragancia">Borrar esta fragancia</button></p>
+        </section>
+
+      </div>
+
+      <!-- Vista: precios por presentación -->
+      <div id="vista-precios" hidden>
+
+        <section class="panel admin-precios">
+          <h2>Precios</h2>
+          <p class="admin-ayuda">Cada presentación tiene el mismo precio para todas las fragancias. Las ofertas se calculan solas sobre este precio.</p>
+          <div id="lista-precios"></div>
+          <p class="admin-mensaje" id="mensaje-precios" role="status" hidden></p>
+        </section>
+
+        <section class="panel admin-precios">
+          <h2>Agregar presentación</h2>
+          <div class="precio-fila">
+            <div class="precio-campo">
+              <label for="nuevo-ml">Tamaño (ml)</label>
+              <input type="number" id="nuevo-ml" min="0.5" step="any" inputmode="decimal">
+            </div>
+            <div class="precio-campo">
+              <label for="nuevo-precio">Precio (Q)</label>
+              <input type="number" id="nuevo-precio" min="1" step="any" inputmode="decimal">
+            </div>
+            <button type="button" class="boton boton-principal" id="agregar-presentacion">Agregar</button>
+          </div>
+          <p class="error-form" id="error-presentacion" role="alert" hidden></p>
+        </section>
+
+      </div>
+
+    </section>
+
+  </main>
+
+</body>
+</html>

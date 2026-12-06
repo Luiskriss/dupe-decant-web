@@ -387,7 +387,7 @@ a { color: inherit; }
   align-items: center;
   gap: 8px;
   flex-wrap: wrap;
-  margin: 16px 0 6px;
+  margin: 10px 0 0;
 }
 
 .filtros-uso .etiqueta { font-size: 0.9rem; color: var(--texto-suave); margin-right: 4px; }
@@ -405,7 +405,7 @@ a { color: inherit; }
 .buscando-todo .filtros-uso { opacity: 0.45; }
 
 #contador-resultados {
-  margin: 10px 0 18px;
+  margin: 14px 0 18px;
   font-size: 0.9rem;
   color: var(--texto-suave);
 }
@@ -702,6 +702,13 @@ a { color: inherit; }
   .encabezado-interior { gap: 8px; padding: 0 14px; }
   .pestanas { gap: 4px; }
   .pestana { padding: 8px 8px; font-size: 0.8rem; }
+  /* la barra fija ocupa poco en el celular: filtros en una sola fila */
+  .barra-catalogo { padding: 8px 0 8px; }
+  .filtros-uso { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; gap: 6px; margin-top: 8px; }
+  .filtros-uso::-webkit-scrollbar { display: none; }
+  .filtros-uso .etiqueta { display: none; } /* los botones se explican solos */
+  #buscador { padding-top: 10px; padding-bottom: 10px; }
+  .filtro { padding: 5px 10px; font-size: 0.78rem; white-space: nowrap; }
   .categoria { min-height: 150px; padding: 16px; }
   .categoria h3 { font-size: 1.4rem; }
   .linea-pedido { grid-template-columns: 1fr auto; }

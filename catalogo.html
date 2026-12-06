@@ -39,7 +39,7 @@
       <p>Elige tu fragancia y la presentación que prefieras.</p>
     </div>
 
-    <!-- Buscador y categorías: se quedan fijos arriba al bajar -->
+    <!-- Buscador, categorías y clima: se quedan fijos arriba al bajar -->
     <div class="barra-catalogo">
       <input type="search" id="buscador" placeholder="Buscar por nombre o marca..." autocomplete="off" aria-label="Buscar fragancia">
       <div class="pestanas" id="pestanas">
@@ -49,13 +49,12 @@
         <button class="pestana" data-categoria="unisex">Unisex</button>
         <button class="pestana" data-categoria="ofertas">Ofertas</button>
       </div>
-    </div>
-
-    <div class="filtros-uso" id="filtros-uso">
-      <span class="etiqueta">Ideal para:</span>
-      <button class="filtro activo" data-uso="todos">Todo el año</button>
-      <button class="filtro" data-uso="frio">Clima frío</button>
-      <button class="filtro" data-uso="calor">Clima cálido</button>
+      <div class="filtros-uso" id="filtros-uso">
+        <span class="etiqueta">Ideal para:</span>
+        <button class="filtro activo" data-uso="todos">Todo el año</button>
+        <button class="filtro" data-uso="frio">Clima frío</button>
+        <button class="filtro" data-uso="calor">Clima cálido</button>
+      </div>
     </div>
 
     <p id="contador-resultados" aria-live="polite"></p>

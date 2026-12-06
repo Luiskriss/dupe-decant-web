@@ -1,0 +1,282 @@
+/* ============================================================
+   Estilos de la pantalla de administración (admin.html)
+   ============================================================ */
+
+.visualmente-oculto {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.admin-login {
+  max-width: 420px;
+  margin: 0 auto 64px;
+}
+
+.admin-barra {
+  position: sticky;
+  top: var(--alto-header);
+  z-index: 30;
+  margin-bottom: 18px;
+}
+
+.admin-barra h2 { margin-bottom: 6px; }
+
+.admin-ayuda {
+  margin: 0 0 14px;
+  font-size: 0.9rem;
+  color: var(--texto-suave);
+}
+
+.admin-fila {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 12px;
+}
+
+.admin-barra input[type="search"] {
+  flex: 1 1 220px;
+  padding: 11px 14px;
+  border: 1px solid var(--borde);
+  border-radius: 999px;
+  background: var(--fondo);
+  color: var(--texto);
+  font-family: var(--sans);
+  font-size: 1rem;
+}
+
+.admin-barra input[type="search"]:focus,
+.admin-pct input:focus {
+  outline: none;
+  border-color: var(--dorado);
+  box-shadow: 0 0 0 3px rgba(207, 176, 122, 0.3);
+}
+
+.admin-solo {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.admin-pct {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.admin-pct label { font-size: 0.9rem; font-weight: 600; }
+
+.admin-pct input {
+  width: 76px;
+  padding: 10px 12px;
+  border: 1px solid var(--borde);
+  border-radius: 10px;
+  background: var(--fondo);
+  color: var(--texto);
+  font-family: var(--sans);
+  font-size: 1rem;
+  text-align: center;
+}
+
+.admin-acciones .boton { padding: 10px 20px; }
+.admin-acciones .boton:disabled { opacity: 0.5; cursor: wait; }
+
+.admin-seleccion { font-size: 0.9rem; }
+.admin-peligro { color: #a03a2a; margin-left: auto; }
+.admin-peligro:hover { color: #7d2b1e; }
+
+.admin-resumen {
+  margin: 14px 0 0;
+  font-size: 0.9rem;
+  color: var(--texto-suave);
+}
+
+.admin-mensaje {
+  margin: 10px 0 0;
+  padding: 10px 14px;
+  border-radius: 10px;
+  background: #e7efe2;
+  color: #3d5c33;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.admin-mensaje.error { background: #f6e0dc; color: #a03a2a; }
+
+.admin-lista {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 10px;
+  padding-bottom: 56px;
+}
+
+.admin-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  background: var(--superficie);
+  border: 1px solid var(--borde);
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.admin-item:hover { border-color: var(--dorado); }
+.admin-item.marcada { background: #fbf3e3; border-color: var(--dorado); }
+
+.admin-item input { width: 20px; height: 20px; accent-color: var(--dorado-texto); flex: 0 0 auto; }
+
+.admin-item .datos { flex: 1 1 auto; min-width: 0; }
+.admin-item .nombre { font-weight: 600; overflow-wrap: anywhere; }
+.admin-item .marca { font-size: 0.8rem; color: var(--texto-suave); }
+
+.admin-estado {
+  flex: 0 0 auto;
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: var(--superficie-2);
+  color: var(--texto-suave);
+}
+
+.admin-estado.activa { background: var(--dorado-texto); color: #fff; }
+
+@media (max-width: 560px) {
+  .admin-barra { position: static; }
+  .admin-peligro { margin-left: 0; }
+}
+
+/* ---------- Pestañas y formulario de fragancia nueva ---------- */
+
+.admin-pestanas { margin: 0 0 16px; }
+
+.admin-nueva {
+  max-width: 560px;
+  margin: 0 auto 64px;
+}
+
+.admin-nueva input[type="file"] { padding: 9px 12px; }
+
+.admin-nueva .admin-ayuda { margin: 6px 0 0; }
+
+.vista-previa {
+  margin-top: 14px;
+  height: 220px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+  border: 1px solid var(--borde);
+  border-radius: var(--radio);
+  overflow: hidden;
+}
+
+.vista-previa img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  padding: 10px;
+}
+
+.admin-nueva .admin-mensaje { margin: 14px 0 0; }
+.admin-nueva .boton { margin-top: 18px; }
+.admin-nueva .boton:disabled { opacity: 0.5; cursor: wait; }
+
+/* ---------- Editar fragancias ---------- */
+
+.admin-buscar-editar {
+  flex: 1 1 220px;
+  padding: 11px 14px;
+  border: 1px solid var(--borde);
+  border-radius: 999px;
+  background: var(--fondo);
+  color: var(--texto);
+  font-family: var(--sans);
+  font-size: 1rem;
+}
+
+.admin-buscar-editar:focus {
+  outline: none;
+  border-color: var(--dorado);
+  box-shadow: 0 0 0 3px rgba(207, 176, 122, 0.3);
+}
+
+.admin-lista-editar { margin-top: 18px; }
+.admin-lista-editar .admin-item { cursor: pointer; }
+
+.admin-mini {
+  flex: 0 0 auto;
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+  border: 1px solid var(--borde);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.admin-mini img { width: 100%; height: 100%; object-fit: contain; }
+.admin-mini.sin-foto { background: var(--superficie-2); }
+
+.vista-previa .sin-foto-texto { display: none; color: var(--texto-suave); font-size: 0.9rem; }
+.vista-previa.sin-foto .sin-foto-texto { display: block; }
+.vista-previa img[hidden] { display: none; }
+
+#editar-form .vista-previa { margin: 0 0 12px; }
+
+.admin-borrar { margin: 18px 0 0; text-align: center; }
+.admin-borrar .admin-peligro { margin-left: 0; font-size: 0.9rem; }
+.admin-nueva .boton-secundario { margin-top: 10px; }
+
+/* ---------- Precios ---------- */
+
+.admin-precios { max-width: 640px; margin: 0 auto 18px; }
+
+.precio-fila {
+  display: flex;
+  align-items: flex-end;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--borde);
+}
+
+.precio-fila:last-child { border-bottom: none; }
+
+.precio-campo { display: flex; flex-direction: column; gap: 4px; }
+
+.precio-campo label,
+.precio-etiqueta { font-size: 0.8rem; font-weight: 600; color: var(--texto-suave); }
+
+.precio-campo input {
+  width: 120px;
+  padding: 10px 12px;
+  border: 1px solid var(--borde);
+  border-radius: 10px;
+  background: var(--fondo);
+  color: var(--texto);
+  font-family: var(--sans);
+  font-size: 1rem;
+}
+
+.precio-campo input:focus {
+  outline: none;
+  border-color: var(--dorado);
+  box-shadow: 0 0 0 3px rgba(207, 176, 122, 0.3);
+}
+
+.precio-fila .boton { padding: 10px 22px; }
+.precio-fila .boton:disabled { opacity: 0.5; cursor: wait; }
+.precio-fila .admin-peligro { margin-left: auto; padding-bottom: 10px; }
+.admin-precios .error-form { margin-top: 10px; }
+.admin-precios .admin-mensaje { margin-top: 12px; }

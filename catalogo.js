@@ -66,7 +66,7 @@ const SVG_FRASCO =
 function crearFoto(f) {
   const caja = crear("div", "foto");
   const imagen = document.createElement("img");
-  imagen.src = "img/" + slugDeNombre(f.nombre_fragancia) + ".jpg";
+  imagen.src = f.foto_url ? f.foto_url : "img/" + slugDeNombre(f.nombre_fragancia) + ".jpg";
   imagen.alt = f.nombre_fragancia + " - " + f.marca_fragancia;
   imagen.loading = "lazy";
   imagen.addEventListener("error", function () {
