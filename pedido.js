@@ -14,6 +14,7 @@ const errorForm = document.getElementById("error-form");
 const confirmacion = document.getElementById("confirmacion");
 const disenoPedido = document.querySelector(".pedido-diseno");
 let ultimoEnlace = "";
+const avisosCarrito = document.getElementById("avisos-carrito");
 
 function crear(etiqueta, clase, texto) {
   const elemento = document.createElement(etiqueta);
@@ -190,5 +191,73 @@ document.getElementById("ya-envie").addEventListener("click", function () {
   confirmacion.appendChild(enlace);
 });
 
+// --- Carrito al día ---
+// El carrito se guarda en el navegador y puede tener días. Al abrir esta página
+// se compara con el catálogo actual: se corrigen los precios y se quitan las
+// fragancias que se agotaron o ya no están.
+
+function mostrarAvisos(avisos) {
+  avisosCarrito.innerHTML = "";
+  avisosCarrito.appendChild(crear("strong", "", "Actualicé tu carrito:"));
+  const lista = document.createElement("ul");
+  avisos.forEach(function (texto) {
+    lista.appendChild(crear("li", "", texto));
+  });
+  avisosCarrito.appendChild(lista);
+  avisosCarrito.hidden = false;
+}
+
+async function sincronizarCarrito() {
+  const items = leerCarrito();
+  if (items.length === 0) return [];
+
+  let datos;
+  try {
+    datos = await cargarDatos();
+  } catch (error) {
+    return []; // sin conexión: se deja el carrito como está
+  }
+
+  const avisos = [];
+  const vigentes = [];
+  items.forEach(function (item) {
+    const fragancia = datos.fragancias.find(function (f) {
+      return f.nombre_fragancia === item.nombre;
+    });
+    const envase = datos.envases.find(function (e) {
+      return Number(e.dimension_envases) === Number(item.ml);
+    });
+
+    if (!fragancia || !envase) {
+      avisos.push("Quité " + item.nombre + " " + item.ml + " ml: ya no está en el catálogo.");
+      return;
+    }
+    if (fragancia.disponible === false) {
+      avisos.push("Quité " + item.nombre + ": está agotada por ahora.");
+      return;
+    }
+
+    const descuento = fragancia.en_oferta ? Number(fragancia.descuento_pct) || 0 : 0;
+    const precioActual = precioFinal(envase.precio, descuento);
+    if (precioActual !== Number(item.precio)) {
+      avisos.push(
+        "Actualicé el precio de " + item.nombre + " " + item.ml + " ml: antes " +
+          formatoQ(item.precio) + ", ahora " + formatoQ(precioActual) + "."
+      );
+      item.precio = precioActual;
+    }
+    vigentes.push(item);
+  });
+
+  if (avisos.length > 0) guardarCarrito(vigentes);
+  return avisos;
+}
+
 actualizarZona();
 dibujarPedido();
+sincronizarCarrito().then(function (avisos) {
+  if (avisos.length > 0) {
+    mostrarAvisos(avisos);
+    dibujarPedido();
+  }
+});

@@ -510,6 +510,29 @@ a { color: inherit; }
 .precio-tachado { font-size: 0.95rem; color: var(--texto-suave); text-decoration: line-through; }
 
 .tarjeta .boton { padding: 11px 16px; }
+
+/* Fragancia agotada: se ve apagada y no se puede pedir */
+.insignia-agotado {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: #5b5650;
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.tarjeta.agotada .foto,
+.tarjeta.agotada h3,
+.tarjeta.agotada .marca,
+.tarjeta.agotada .etiquetas,
+.tarjeta.agotada .precio { opacity: 0.5; }
+
+.tarjeta.agotada .foto img { filter: grayscale(1); }
+.tarjeta .boton:disabled { cursor: not-allowed; opacity: 0.7; }
+.tarjeta .boton:disabled:hover { background: transparent; color: var(--texto); }
 .tarjeta .boton.agregado { background: #e7efe2; color: #3d5c33; }
 
 .mensaje-estado {
@@ -653,6 +676,20 @@ a { color: inherit; }
 }
 
 .carrito-vacio .boton { margin-top: 16px; }
+
+/* Avisos cuando el carrito se actualiza solo (precios o agotados) */
+.aviso-carrito {
+  margin: 0 0 16px;
+  padding: 12px 14px;
+  background: #f6ecd8;
+  border-radius: 10px;
+  font-size: 0.88rem;
+  color: #5d4724;
+}
+
+.aviso-carrito strong { display: block; margin-bottom: 4px; }
+.aviso-carrito ul { margin: 0; padding-left: 18px; }
+.aviso-carrito li { margin: 2px 0; }
 
 /* ---------- Confirmación después de enviar ---------- */
 

@@ -280,3 +280,30 @@
 .precio-fila .admin-peligro { margin-left: auto; padding-bottom: 10px; }
 .admin-precios .error-form { margin-top: 10px; }
 .admin-precios .admin-mensaje { margin-top: 12px; }
+
+/* ---------- Disponibilidad ---------- */
+
+.admin-alternar {
+  flex: 0 0 auto;
+  padding: 5px 12px;
+  border: 1px solid var(--borde);
+  border-radius: 999px;
+  background: var(--superficie);
+  color: var(--texto);
+  font-family: var(--sans);
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.admin-alternar:hover { border-color: var(--dorado); }
+.admin-alternar:disabled { opacity: 0.5; cursor: wait; }
+
+.admin-estado.agotado { background: #5b5650; color: #fff; }
+.admin-item.admin-agotada .datos,
+.admin-item.admin-agotada .admin-mini { opacity: 0.55; }
+
+@media (max-width: 560px) {
+  .admin-lista-editar .admin-item { flex-wrap: wrap; }
+  .admin-lista-editar .datos { flex: 1 1 60%; }
+}

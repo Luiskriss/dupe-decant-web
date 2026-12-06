@@ -93,7 +93,7 @@ botonCerrar.addEventListener("click", async function () {
 async function cargarFragancias() {
   const { data, error } = await sb
     .from("fragancias")
-    .select("id_fragancia, nombre_fragancia, marca_fragancia, clasificacion, tipo_uso, en_oferta, descuento_pct, foto_url")
+    .select("id_fragancia, nombre_fragancia, marca_fragancia, clasificacion, tipo_uso, en_oferta, descuento_pct, foto_url, disponible")
     .order("nombre_fragancia");
 
   if (error) {
@@ -496,6 +496,7 @@ const editarNombre = document.getElementById("editar-nombre");
 const editarMarca = document.getElementById("editar-marca");
 const editarClasificacion = document.getElementById("editar-clasificacion");
 const editarUso = document.getElementById("editar-uso");
+const editarDisponible = document.getElementById("editar-disponible");
 const editarFoto = document.getElementById("editar-foto");
 const editarImagen = document.getElementById("editar-imagen");
 const editarCajaFoto = document.getElementById("editar-caja-foto");
@@ -537,6 +538,21 @@ function dibujarListaEditar() {
       datos.appendChild(crear("div", "marca", f.marca_fragancia));
       fila.appendChild(datos);
 
+      const agotada = f.disponible === false;
+      fila.classList.toggle("admin-agotada", agotada);
+      if (agotada) fila.appendChild(crear("span", "admin-estado agotado", "Agotado"));
+
+      const alternar = crear("button", "admin-alternar", agotada ? "Reponer" : "Agotar");
+      alternar.type = "button";
+      alternar.addEventListener("click", function (evento) {
+        evento.stopPropagation(); // que no se abra el editor
+        cambiarDisponibilidad(f, alternar);
+      });
+      alternar.addEventListener("keydown", function (evento) {
+        evento.stopPropagation();
+      });
+      fila.appendChild(alternar);
+
       fila.appendChild(crear("span", "admin-estado", "Editar ›"));
 
       const abrir = function () {
@@ -559,6 +575,35 @@ function dibujarListaEditar() {
 
 buscarEditar.addEventListener("input", dibujarListaEditar);
 
+// Marca una fragancia como agotada (o la repone) con un solo toque
+async function cambiarDisponibilidad(f, boton) {
+  const nuevoValor = f.disponible === false; // si estaba agotada, se repone
+  boton.disabled = true;
+  const { data, error } = await sb
+    .from("fragancias")
+    .update({ disponible: nuevoValor })
+    .eq("id_fragancia", f.id_fragancia)
+    .select("id_fragancia");
+  boton.disabled = false;
+
+  if (error) {
+    avisarEditar("No se guardó: " + error.message, true);
+    return;
+  }
+  if (!data || data.length !== 1) {
+    avisarEditar("No se guardó nada. Cierra sesión, vuelve a entrar e intenta de nuevo.", true);
+    return;
+  }
+  await cargarFragancias();
+  avisarEditar("«" + f.nombre_fragancia + "» " + (nuevoValor ? "vuelve a estar disponible." : "quedó marcada como agotada."), false);
+}
+
+function avisarEditar(texto, esError) {
+  mensajeEditar.textContent = texto;
+  mensajeEditar.classList.toggle("error", Boolean(esError));
+  mensajeEditar.hidden = false;
+}
+
 function mostrarFotoActual(f) {
   editarCajaFoto.classList.remove("sin-foto");
   editarImagen.hidden = false;
@@ -577,6 +622,7 @@ function abrirEditor(f) {
   editarMarca.value = f.marca_fragancia;
   editarClasificacion.value = f.clasificacion;
   editarUso.value = f.tipo_uso;
+  editarDisponible.value = f.disponible === false ? "no" : "si";
   editarFoto.value = "";
   if (fotoTemporal) URL.revokeObjectURL(fotoTemporal);
   fotoTemporal = null;
@@ -656,6 +702,7 @@ botonGuardarEdicion.addEventListener("click", async function () {
     marca_fragancia: marca,
     clasificacion: editarClasificacion.value,
     tipo_uso: editarUso.value,
+    disponible: editarDisponible.value === "si",
   };
   const rutaVieja = rutaDeStorage(editando.foto_url);
 

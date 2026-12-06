@@ -66,6 +66,8 @@ const SVG_FRASCO =
 function crearFoto(f) {
   const caja = crear("div", "foto");
   const imagen = document.createElement("img");
+  // Si la foto se subió desde el panel de administrador, viene en foto_url;
+  // si no, se busca en la carpeta img/ como antes.
   imagen.src = f.foto_url ? f.foto_url : "img/" + slugDeNombre(f.nombre_fragancia) + ".jpg";
   imagen.alt = f.nombre_fragancia + " - " + f.marca_fragancia;
   imagen.loading = "lazy";
@@ -80,10 +82,14 @@ function crearFoto(f) {
 function crearTarjeta(f) {
   const tarjeta = crear("article", "tarjeta");
   const descuento = f.en_oferta ? Number(f.descuento_pct) || 0 : 0;
+  const agotada = f.disponible === false;
+  if (agotada) tarjeta.classList.add("agotada");
 
   tarjeta.appendChild(crearFoto(f));
 
-  if (descuento > 0) {
+  if (agotada) {
+    tarjeta.appendChild(crear("span", "insignia-agotado", "Agotado"));
+  } else if (descuento > 0) {
     tarjeta.appendChild(crear("span", "insignia-oferta", "-" + descuento + "%"));
   }
 
@@ -101,6 +107,7 @@ function crearTarjeta(f) {
 
   const selector = crear("select");
   selector.setAttribute("aria-label", "Presentación de " + f.nombre_fragancia);
+  selector.disabled = agotada;
   envases.forEach(function (e, indice) {
     const opcion = crear("option", "", e.dimension_envases + " ml");
     opcion.value = indice;
@@ -125,6 +132,13 @@ function crearTarjeta(f) {
   }
   selector.addEventListener("change", mostrarPrecio);
   mostrarPrecio();
+
+  if (agotada) {
+    const aviso = crear("button", "boton boton-secundario boton-ancho", "Agotado por ahora");
+    aviso.disabled = true;
+    tarjeta.appendChild(aviso);
+    return tarjeta;
+  }
 
   const boton = crear("button", "boton boton-principal boton-ancho", "Agregar al carrito");
   boton.addEventListener("click", function () {
@@ -166,9 +180,14 @@ function mensajeSinResultados(busqueda) {
 
 function dibujarCatalogo() {
   const busqueda = normalizar(buscador.value.trim());
-  const visibles = fragancias.filter(function (f) {
-    return seMuestra(f, busqueda);
-  });
+  const visibles = fragancias
+    .filter(function (f) {
+      return seMuestra(f, busqueda);
+    })
+    // las agotadas van al final (el orden alfabético se conserva)
+    .sort(function (a, b) {
+      return (a.disponible === false) - (b.disponible === false);
+    });
 
   zonaCatalogo.classList.toggle("buscando-todo", busqueda !== "");
   catalogo.innerHTML = "";

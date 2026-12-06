@@ -9,7 +9,7 @@ async function cargarDatos() {
   const [resFrag, resEnv] = await Promise.all([
     fetch(
       SUPABASE_URL +
-        "/rest/v1/fragancias?select=id_fragancia,nombre_fragancia,marca_fragancia,clasificacion,tipo_uso,en_oferta,descuento_pct,foto_url&order=nombre_fragancia",
+        "/rest/v1/fragancias?select=id_fragancia,nombre_fragancia,marca_fragancia,clasificacion,tipo_uso,en_oferta,descuento_pct,foto_url,disponible&order=nombre_fragancia",
       { headers: cabeceras }
     ),
     fetch(
